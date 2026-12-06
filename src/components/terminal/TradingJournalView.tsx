@@ -112,6 +112,17 @@ export function TradingJournalView({
           onActionNotice('Saved strategy tag & trade evaluation note.');
         }}
       />
+
+      <footer className="flex justify-end pt-1">
+        <a
+          href="https://alfa-studio.web.id"
+          target="_blank"
+          rel="noopener noreferrer"
+          className="text-[10px] text-[var(--text-muted)]/30 transition-colors hover:text-[var(--text-muted)]/70"
+        >
+          alfa-studio.web.id
+        </a>
+      </footer>
     </motion.div>
   );
 }

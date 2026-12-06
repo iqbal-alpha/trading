@@ -57,3 +57,5 @@ The app runs without Supabase and saves progress in the browser. To enable cloud
 ## Deployment
 
 Import the repository into Vercel, add the environment variables above, and deploy.
+
+<p align="right"><sub><sub><a href="https://alfa-studio.web.id">alfa-studio.web.id</a></sub></sub></p>

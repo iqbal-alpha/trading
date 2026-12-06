@@ -445,15 +445,25 @@ export function BottomDock({
       </div>
 
       {/* Footer Status Line */}
-      <div className="border-t border-[var(--border-subtle)] px-4 py-2 text-[11px] text-[var(--text-muted)]">
-        <span className={feedMode === 'fallback' ? 'text-[var(--accent)]' : 'text-[var(--long)]'}>
-          ●
-        </span>{' '}
-        Client-Side Tick Matching Engine active (
-        {feedMode === 'fallback'
-          ? 'GBM Offline Simulator · 650ms ticks'
-          : 'Binance Vision Stream'}
-        ) · Checks TP_HIT, SL_HIT, LIQUIDATED &amp; Prop Firm Drawdown on every tick
+      <div className="flex flex-wrap items-center justify-between gap-2 border-t border-[var(--border-subtle)] px-4 py-2 text-[11px] text-[var(--text-muted)]">
+        <div>
+          <span className={feedMode === 'fallback' ? 'text-[var(--accent)]' : 'text-[var(--long)]'}>
+            ●
+          </span>{' '}
+          Client-Side Tick Matching Engine active (
+          {feedMode === 'fallback'
+            ? 'GBM Offline Simulator · 650ms ticks'
+            : 'Binance Vision Stream'}
+          ) · Checks TP_HIT, SL_HIT, LIQUIDATED &amp; Prop Firm Drawdown on every tick
+        </div>
+        <a
+          href="https://alfa-studio.web.id"
+          target="_blank"
+          rel="noopener noreferrer"
+          className="text-[10px] text-[var(--text-muted)]/30 transition-colors hover:text-[var(--text-muted)]/70"
+        >
+          alfa-studio.web.id
+        </a>
       </div>
     </section>
   );

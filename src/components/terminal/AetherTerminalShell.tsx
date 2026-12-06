@@ -270,6 +270,16 @@ export function AetherTerminalShell() {
                 );
               })}
             </nav>
+            <div className="flex justify-center pb-0.5">
+              <a
+                href="https://alfa-studio.web.id"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="text-[9px] leading-none text-[var(--text-muted)]/25 transition-colors hover:text-[var(--text-muted)]/60"
+              >
+                alfa-studio.web.id
+              </a>
+            </div>
           </footer>
         </main>
       )}
